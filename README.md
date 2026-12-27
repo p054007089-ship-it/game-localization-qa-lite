@@ -1,5 +1,7 @@
 # Game Localization QA Lite - Zero-API CSV Linter (MIT)
 
+<p align="center"><a href="https://p054007089.itch.io/game-localization-string-studio"><img src="https://img.itch.zone/aW1nLzM1MDU3MDExLmdpZg==/original/e32Qfh.gif" alt="Localization String & Missing-Key Studio preview" width="520" /></a></p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 [![Python: 3.9+ stdlib](https://img.shields.io/badge/Python-3.9%2B_zero_deps-blue.svg)](#quick-start)
 
