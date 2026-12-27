@@ -1,0 +1,5 @@
+keys,en,fr,de
+UI_PLAY,Play,Jouer,Spielen
+UI_SCORE,Score: {0},Score : {0},Punkte: {0}
+UI_LIVES,%d lives,%d vies,%d Leben
+UI_QUIT,Quit,Quitter,Beenden
