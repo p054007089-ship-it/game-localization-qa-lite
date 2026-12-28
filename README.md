@@ -13,7 +13,7 @@ A tiny, **100% offline** Python 3.9+ linter that catches the three bugs that qui
 ## Quick start
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/p054007089-ship-it/game-localization-qa-lite.git
 cd game-localization-qa-lite
 
 python3 l10n_lite.py scan samples/clean_godot.csv
