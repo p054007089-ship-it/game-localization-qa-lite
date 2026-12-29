@@ -8,7 +8,7 @@
 A tiny, **100% offline** Python 3.9+ linter that catches the three bugs that quietly break multi-language indie games: broken spreadsheet CSV quoting, dropped or mismatched `{0}` / `%s` / `%d` / `{name}` placeholders, and missing or duplicate keys.
 
 - **Zero network calls, zero translation APIs, zero third-party packages.**
-- [Pro Studio ($4.99 on itch.io)](https://p054007089.itch.io/game-localization-string-studio) adds Gettext `.po` / plural checks, markup tags, stale-translation diffs, RFC-4180 quote normalization, Godot 4 / Unity / JSON / PO exports, Dialogue Studio CSV merge, 6 multi-locale sample sets, and an offline HTML heatmap studio.
+- [Pro Studio ($1.99 on itch.io)](https://p054007089.itch.io/game-localization-string-studio) adds Gettext `.po` / plural checks, markup tags, stale-translation diffs, RFC-4180 quote normalization, Godot 4 / Unity / JSON / PO exports, Dialogue Studio CSV merge, 6 multi-locale sample sets, and an offline HTML heatmap studio.
 
 ## Quick start
 
@@ -26,7 +26,7 @@ Add `--json` for machine-readable CI output. Exit codes: `0` clean, `1` errors f
 
 ## Lite (MIT) vs Pro Studio
 
-| Capability | Lite (this repo, MIT) | [Pro Studio ($4.99 on itch.io)](https://p054007089.itch.io/game-localization-string-studio) |
+| Capability | Lite (this repo, MIT) | [Pro Studio ($1.99 on itch.io)](https://p054007089.itch.io/game-localization-string-studio) |
 | :--- | :---: | :---: |
 | Offline CSV quote, placeholder, duplicate &amp; missing-key checks | Included | Included |
 | Per-locale coverage summary (`--json` + CI exit codes) | Included | Included |
